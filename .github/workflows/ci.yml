@@ -18,7 +18,10 @@ jobs:
 
       - uses: actions/setup-go@v6
         with:
-          go-version: "1.25"
+          # Follow the branch's go.mod so dependency PRs that raise the go
+          # directive (e.g. x/crypto requiring Go 1.26) get the matching
+          # toolchain instead of failing on a hard-coded version.
+          go-version-file: go.mod
 
       - name: Install dependencies
         run: go mod download
