@@ -1,11 +1,11 @@
 module github.com/drose-drcs/signpost
 
-go 1.25.0
+go 1.26.0
 
 require (
-	github.com/emersion/go-msgauth v0.7.0
-	github.com/go-chi/chi/v5 v5.2.5
-	github.com/mattn/go-sqlite3 v1.14.38
+	github.com/emersion/go-msgauth v0.7.2
+	github.com/go-chi/chi/v5 v5.5.0
+	github.com/mattn/go-sqlite3 v1.14.55
 )
 
-require golang.org/x/crypto v0.53.0
+require golang.org/x/crypto v0.59.0
